@@ -1,0 +1,1240 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="verdict">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Draugelis &amp; Draugelis, PLLC &mdash; Personal Injury Attorneys</title>
+<meta name="description" content="Draugelis &amp; Draugelis, PLLC &mdash; Personal injury attorneys who spent a decade defending insurance companies, then switched sides to fight for you. Free consultations. No upfront costs.">
+<meta name="keywords" content="personal injury lawyer, criminal defense, family law, business disputes, trial attorney, free consultation, contingency fee">
+<meta property="og:title" content="Draugelis &amp; Draugelis, PLLC &mdash; Creativity. Experience. Results.">
+<meta property="og:description" content="Former defense firm attorneys now fighting for individuals and local businesses. Personal injury, criminal defense, family law, business disputes.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LegalService",
+  "name":"Draugelis & Draugelis, PLLC",
+  "description":"Personal injury law firm specializing in trial work, criminal defense, family law, and business disputes.",
+  "url":"https://danddlawfirm.com",
+  "areaServed":"Michigan",
+  "priceRange":"Free Consultation / Contingency Fee",
+  "employee":[
+    {"@type":"Person","name":"Sam Draugelis","jobTitle":"Partner"},
+    {"@type":"Person","name":"Nick Draugelis","jobTitle":"Partner"},
+    {"@type":"Person","name":"Chandler Olah","jobTitle":"Attorney"},
+    {"@type":"Person","name":"Alex Krysztof","jobTitle":"Attorney"}
+  ]
+}
+</script>
+
+<style>
+/* ========== RESET & BASE ========== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden;transition:background .5s ease,color .5s ease}
+a{color:var(--accent);text-decoration:none;transition:color .3s}
+a:hover{color:var(--accent-glow)}
+h1,h2,h3,h4{font-family:'Playfair Display',serif;line-height:1.3}
+img{max-width:100%;display:block}
+ul{list-style:none}
+button{cursor:pointer;border:none;background:none;font-family:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* ========== SKIP LINK ========== */
+.skip-link{position:absolute;top:-100%;left:16px;background:var(--accent);color:#fff;padding:8px 16px;z-index:10000;border-radius:0 0 8px 8px;font-weight:600;transition:top .3s}
+.skip-link:focus{top:0}
+
+/* ========== THEME: VERDICT (charcoal/crimson) ========== */
+[data-theme="verdict"]{
+  --bg:#1A1A1A;--bg-alt:#242424;--text:#E8E4E0;--text-muted:#9A9490;
+  --accent:#C41E3A;--accent-glow:#E02848;--card-bg:rgba(36,36,36,0.9);
+  --card-border:rgba(196,30,58,0.18);--nav-bg:rgba(26,26,26,0.88);
+  --hero-overlay:rgba(26,26,26,0.75);--particle-color:196,30,58;
+  --section-divider:rgba(196,30,58,0.12);
+}
+/* ========== THEME: COUNSEL (navy/silver) ========== */
+[data-theme="counsel"]{
+  --bg:#0C1929;--bg-alt:#132238;--text:#E0E4EA;--text-muted:#8495AC;
+  --accent:#A0B4CC;--accent-glow:#C0D0E4;--card-bg:rgba(19,34,56,0.9);
+  --card-border:rgba(160,180,204,0.15);--nav-bg:rgba(12,25,41,0.88);
+  --hero-overlay:rgba(12,25,41,0.72);--particle-color:160,180,204;
+  --section-divider:rgba(160,180,204,0.1);
+}
+/* ========== THEME: ADVOCATE (cream/dark green) ========== */
+[data-theme="advocate"]{
+  --bg:#F5F0E8;--bg-alt:#EAE4D8;--text:#1A2E1A;--text-muted:#5A6E5A;
+  --accent:#2D5A27;--accent-glow:#3A7232;--card-bg:rgba(255,255,255,0.88);
+  --card-border:rgba(45,90,39,0.12);--nav-bg:rgba(245,240,232,0.92);
+  --hero-overlay:rgba(26,46,26,0.68);--particle-color:45,90,39;
+  --section-divider:rgba(45,90,39,0.1);
+}
+
+/* ========== LOADING SCREEN ========== */
+#loading-screen{position:fixed;top:0;left:0;width:100%;height:100%;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:99999;transition:opacity .6s ease}
+#loading-screen.fade-out{opacity:0;pointer-events:none}
+#loading-screen .logo-text{font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:700;color:var(--accent);letter-spacing:4px;text-align:center}
+#loading-screen .logo-text span{display:block;font-size:1rem;letter-spacing:6px;color:var(--text-muted);margin-top:8px;font-family:'Inter',sans-serif;font-weight:400}
+#loading-screen .spinner{width:48px;height:48px;margin-top:32px;border:3px solid var(--card-border);border-top-color:var(--accent);border-radius:50%;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ========== SCROLL PROGRESS ========== */
+#scroll-progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent-glow));width:0%;z-index:9999;transition:width .1s linear}
+
+/* ========== CURSOR GLOW ========== */
+#cursor-glow{position:fixed;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(var(--particle-color),0.08) 0%,transparent 70%);pointer-events:none;z-index:1;transform:translate(-50%,-50%);transition:opacity .3s;opacity:0}
+body:hover #cursor-glow{opacity:1}
+
+/* ========== NAV ========== */
+.nav{position:fixed;top:0;left:0;width:100%;z-index:1000;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;transition:all .4s ease}
+.nav.scrolled{background:var(--nav-bg);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:0 2px 20px rgba(0,0,0,0.15);padding:12px 40px}
+.nav-logo{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;color:var(--text);letter-spacing:1px}
+.nav-logo span{color:var(--accent)}
+.nav-links{display:flex;align-items:center;gap:28px}
+.nav-links a{color:var(--text-muted);font-size:.85rem;font-weight:500;letter-spacing:.5px;text-transform:uppercase;transition:color .3s}
+.nav-links a:hover{color:var(--accent)}
+.nav-cta-btn{background:var(--accent);color:#fff !important;padding:10px 24px;border-radius:8px;font-weight:600;font-size:.85rem;letter-spacing:.5px;transition:all .3s}
+.nav-cta-btn:hover{background:var(--accent-glow);transform:translateY(-1px);box-shadow:0 4px 16px rgba(var(--particle-color),0.3)}
+
+/* ========== HAMBURGER ========== */
+.hamburger{display:none;flex-direction:column;gap:5px;width:28px;cursor:pointer;z-index:1001}
+.hamburger span{display:block;width:100%;height:2px;background:var(--text);transition:all .3s ease;transform-origin:center}
+.hamburger.active span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.hamburger.active span:nth-child(2){opacity:0}
+.hamburger.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+
+/* ========== MOBILE NAV ========== */
+.mobile-nav{position:fixed;top:0;left:0;width:100%;height:100%;background:var(--bg);z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;opacity:0;visibility:hidden;transition:all .4s ease}
+.mobile-nav.active{opacity:1;visibility:visible}
+.mobile-nav a{font-family:'Playfair Display',serif;font-size:1.8rem;color:var(--text);transition:color .3s}
+.mobile-nav a:hover{color:var(--accent)}
+
+/* ========== HERO ========== */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 24px 80px;overflow:hidden}
+.hero-bg-pattern{position:absolute;inset:0;opacity:.04;background-image:
+  linear-gradient(30deg,var(--accent) 12%,transparent 12.5%,transparent 87%,var(--accent) 87.5%,var(--accent)),
+  linear-gradient(150deg,var(--accent) 12%,transparent 12.5%,transparent 87%,var(--accent) 87.5%,var(--accent)),
+  linear-gradient(30deg,var(--accent) 12%,transparent 12.5%,transparent 87%,var(--accent) 87.5%,var(--accent)),
+  linear-gradient(150deg,var(--accent) 12%,transparent 12.5%,transparent 87%,var(--accent) 87.5%,var(--accent)),
+  linear-gradient(60deg,rgba(var(--particle-color),0.4) 25%,transparent 25.5%,transparent 75%,rgba(var(--particle-color),0.4) 75%,rgba(var(--particle-color),0.4)),
+  linear-gradient(60deg,rgba(var(--particle-color),0.4) 25%,transparent 25.5%,transparent 75%,rgba(var(--particle-color),0.4) 75%,rgba(var(--particle-color),0.4));
+  background-size:80px 140px;
+  background-position:0 0,0 0,40px 70px,40px 70px,0 0,40px 70px}
+.hero-content{position:relative;z-index:2;max-width:860px}
+.hero-label{font-size:.8rem;text-transform:uppercase;letter-spacing:4px;color:var(--accent);font-weight:600;margin-bottom:16px}
+.hero h1{font-size:clamp(2.4rem,5.5vw,4.2rem);font-weight:800;margin-bottom:16px;background:linear-gradient(135deg,var(--text),var(--accent),var(--text),var(--accent-glow));background-size:300% 300%;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:shimmer 6s ease infinite}
+@keyframes shimmer{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.hero-tagline{font-family:'Playfair Display',serif;font-size:clamp(1.2rem,2.5vw,1.8rem);color:var(--accent);font-weight:600;letter-spacing:3px;margin-bottom:12px}
+.hero .typed-line{font-size:clamp(.95rem,2vw,1.2rem);color:var(--text-muted);min-height:2em;margin-bottom:36px}
+.hero .typed-line .cursor-blink{display:inline-block;width:2px;height:1.2em;background:var(--accent);vertical-align:text-bottom;animation:blink 1s step-end infinite;margin-left:2px}
+@keyframes blink{50%{opacity:0}}
+.hero-buttons{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.btn-primary{display:inline-block;background:var(--accent);color:#fff;padding:16px 40px;border-radius:10px;font-size:1rem;font-weight:600;letter-spacing:.5px;transition:all .3s;position:relative;overflow:hidden}
+.btn-primary:hover{background:var(--accent-glow);transform:translateY(-2px);box-shadow:0 8px 30px rgba(var(--particle-color),0.35)}
+.btn-primary .ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,0.3);transform:scale(0);animation:ripple-anim .6s ease-out}
+@keyframes ripple-anim{to{transform:scale(4);opacity:0}}
+.btn-outline{display:inline-block;border:2px solid var(--accent);color:var(--accent);padding:14px 36px;border-radius:10px;font-size:1rem;font-weight:600;letter-spacing:.5px;transition:all .3s}
+.btn-outline:hover{background:rgba(var(--particle-color),0.1);transform:translateY(-2px)}
+
+/* ========== SECTIONS ========== */
+section{position:relative;z-index:2;padding:100px 24px}
+.section-alt{background:var(--bg-alt)}
+.container{max-width:1140px;margin:0 auto}
+.section-label{font-size:.8rem;text-transform:uppercase;letter-spacing:3px;color:var(--accent);font-weight:600;margin-bottom:8px}
+.section-title{font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:700;margin-bottom:16px}
+.section-subtitle{color:var(--text-muted);font-size:1.05rem;max-width:600px;margin-bottom:48px}
+.text-center{text-align:center}
+.text-center .section-subtitle{margin-left:auto;margin-right:auto}
+.section-divider{height:1px;background:var(--section-divider);border:none;margin:0}
+
+/* ========== STATS BAR ========== */
+.stats-bar{background:var(--bg-alt);border-top:1px solid var(--section-divider);border-bottom:1px solid var(--section-divider)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center;padding:32px 0}
+.stat-item .stat-number{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--accent)}
+.stat-item .stat-label{font-size:.85rem;color:var(--text-muted);margin-top:4px}
+
+/* ========== ABOUT ========== */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-image-placeholder{width:100%;aspect-ratio:4/3;background:var(--card-bg);border:1px solid var(--card-border);border-radius:16px;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}
+.about-image-placeholder svg{width:80px;height:80px;color:var(--accent);opacity:.3}
+.about-badge{display:inline-block;background:rgba(var(--particle-color),0.1);border:1px solid var(--card-border);border-radius:10px;padding:16px 24px;margin-top:24px}
+.about-badge strong{color:var(--accent)}
+
+/* ========== CARDS ========== */
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px}
+.card{background:var(--card-bg);backdrop-filter:blur(12px);border:1px solid var(--card-border);border-radius:12px;padding:40px 32px;transition:all .4s ease;transform-style:preserve-3d;perspective:1000px;position:relative;overflow:hidden}
+.card:hover{border-color:var(--accent);box-shadow:0 12px 40px rgba(var(--particle-color),0.12)}
+.card-icon{width:48px;height:48px;color:var(--accent);margin-bottom:20px}
+.card h3{font-size:1.3rem;margin-bottom:12px}
+.card p{color:var(--text-muted);font-size:.95rem}
+
+/* ========== TEAM ========== */
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:36px}
+.team-card{text-align:center;padding:40px 24px;background:var(--card-bg);border:1px solid var(--card-border);border-radius:12px;transition:all .4s ease}
+.team-card:hover{border-color:var(--accent);box-shadow:0 12px 40px rgba(var(--particle-color),0.12);transform:translateY(-4px)}
+.team-avatar{width:100px;height:100px;border-radius:50%;background:rgba(var(--particle-color),0.08);border:3px solid var(--card-border);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;transition:border-color .3s}
+.team-card:hover .team-avatar{border-color:var(--accent)}
+.team-avatar svg{width:40px;height:40px;color:var(--accent);opacity:.5}
+.team-name{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:700;margin-bottom:4px}
+.team-role{color:var(--text-muted);font-size:.85rem;letter-spacing:.5px}
+
+/* ========== FAQ ========== */
+.faq-list{max-width:760px;margin:0 auto}
+.faq-item{border:1px solid var(--card-border);border-radius:12px;margin-bottom:12px;overflow:hidden;transition:border-color .3s}
+.faq-item.active{border-color:var(--accent)}
+.faq-question{display:flex;align-items:center;justify-content:space-between;padding:20px 24px;cursor:pointer;font-weight:600;font-size:1rem;transition:color .3s;background:var(--card-bg)}
+.faq-question:hover{color:var(--accent)}
+.faq-question svg{width:20px;height:20px;transition:transform .3s;flex-shrink:0;color:var(--accent)}
+.faq-item.active .faq-question svg{transform:rotate(180deg)}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq-answer-inner{padding:0 24px 20px;color:var(--text-muted);font-size:.95rem;line-height:1.7}
+
+/* ========== CTA SECTION ========== */
+.cta-section{text-align:center}
+.cta-section .cta-box{background:var(--card-bg);border:1px solid var(--card-border);border-radius:16px;padding:60px 40px;max-width:700px;margin:0 auto}
+.contact-form{max-width:500px;margin:24px auto 0;display:flex;flex-direction:column;gap:16px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-input{background:var(--bg);border:1px solid var(--card-border);border-radius:10px;padding:14px 18px;color:var(--text);font-size:.95rem;font-family:'Inter',sans-serif;transition:border-color .3s;width:100%}
+.form-input:focus{border-color:var(--accent);outline:none}
+textarea.form-input{resize:vertical;min-height:100px}
+.form-input::placeholder{color:var(--text-muted)}
+
+/* ========== FOOTER ========== */
+.footer{background:var(--bg-alt);border-top:1px solid var(--section-divider);padding:60px 24px 32px;position:relative;z-index:2}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;max-width:1140px;margin:0 auto}
+.footer h4{font-size:.85rem;text-transform:uppercase;letter-spacing:2px;color:var(--accent);margin-bottom:16px}
+.footer a{color:var(--text-muted);font-size:.9rem;display:block;margin-bottom:8px;transition:color .3s}
+.footer a:hover{color:var(--accent)}
+.footer-about{max-width:300px}
+.footer-about p{color:var(--text-muted);font-size:.85rem;line-height:1.6}
+.footer-contact-item{display:flex;align-items:center;gap:8px;color:var(--text-muted);font-size:.85rem;margin-bottom:8px}
+.footer-contact-item svg{width:16px;height:16px;color:var(--accent);flex-shrink:0}
+.footer-bottom{max-width:1140px;margin:40px auto 0;padding-top:24px;border-top:1px solid var(--section-divider);text-align:center}
+.footer-disclaimer{color:var(--text-muted);font-size:.75rem;line-height:1.7;margin-bottom:16px;max-width:700px;margin-left:auto;margin-right:auto}
+.footer-credit{color:var(--text-muted);font-size:.8rem}
+.footer-credit a{display:inline;font-size:.8rem}
+
+/* ========== THEME SWITCHER ========== */
+.theme-switcher{position:fixed;right:16px;top:50%;transform:translateY(-50%);z-index:9000;display:flex;flex-direction:column;align-items:center;gap:12px;background:rgba(var(--particle-color),0.06);backdrop-filter:blur(16px);border:1px solid var(--card-border);border-radius:20px;padding:16px 10px}
+.theme-switcher .label{writing-mode:vertical-rl;text-orientation:mixed;font-size:.65rem;letter-spacing:2px;text-transform:uppercase;color:var(--text-muted);font-weight:600;margin-bottom:4px}
+.theme-dot{width:20px;height:20px;border-radius:50%;cursor:pointer;border:2px solid transparent;transition:all .3s;position:relative}
+.theme-dot:hover{transform:scale(1.2)}
+.theme-dot.active{border-color:#fff;box-shadow:0 0 12px rgba(var(--particle-color),0.5)}
+.theme-dot[data-theme="verdict"]{background:linear-gradient(135deg,#1A1A1A,#C41E3A)}
+.theme-dot[data-theme="counsel"]{background:linear-gradient(135deg,#0C1929,#A0B4CC)}
+.theme-dot[data-theme="advocate"]{background:linear-gradient(135deg,#F5F0E8,#2D5A27)}
+
+/* ========== VOICE SWITCHER ========== */
+.voice-switcher{position:fixed;bottom:24px;left:24px;z-index:9000;display:flex;align-items:center;gap:8px}
+.voice-toggle{width:44px;height:44px;border-radius:50%;background:rgba(var(--particle-color),0.08);backdrop-filter:blur(16px);border:1px solid var(--card-border);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .3s;color:var(--accent)}
+.voice-toggle:hover{background:rgba(var(--particle-color),0.15)}
+.voice-dots{display:flex;gap:6px;background:rgba(var(--particle-color),0.06);backdrop-filter:blur(16px);border:1px solid var(--card-border);border-radius:24px;padding:8px 14px;opacity:0;visibility:hidden;transform:translateX(-10px);transition:all .3s}
+.voice-switcher.expanded .voice-dots{opacity:1;visibility:visible;transform:translateX(0)}
+.voice-dot{width:18px;height:18px;border-radius:50%;cursor:pointer;border:2px solid transparent;transition:all .3s;display:flex;align-items:center;justify-content:center;font-size:.55rem;font-weight:700;color:#fff}
+.voice-dot:hover{transform:scale(1.15)}
+.voice-dot.active{border-color:#fff;box-shadow:0 0 8px rgba(var(--particle-color),0.4)}
+.voice-dot[data-voice="statesman"]{background:#4A5568}
+.voice-dot[data-voice="trial-lawyer"]{background:#C41E3A}
+.voice-dot[data-voice="counselor"]{background:#6B8E5A}
+.voice-dot[data-voice="advocate"]{background:#D69E2E}
+.voice-dot[data-voice="pragmatist"]{background:#2B6CB0}
+.voice-dot[data-voice="storyteller"]{background:#805AD5}
+.voice-dot[data-voice="direct"]{background:#1A202C}
+.voice-name-tooltip{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);background:var(--card-bg);border:1px solid var(--card-border);border-radius:8px;padding:6px 12px;font-size:.7rem;color:var(--text);white-space:nowrap;opacity:0;visibility:hidden;transition:all .2s;pointer-events:none}
+.voice-dot:hover .voice-name-tooltip{opacity:1;visibility:visible;bottom:calc(100% + 6px)}
+
+/* ========== ANIM SWITCHER ========== */
+.anim-switcher{position:fixed;left:16px;top:50%;transform:translateY(-50%);z-index:9000;display:flex;flex-direction:column;align-items:center;gap:8px;background:rgba(var(--particle-color),0.06);backdrop-filter:blur(16px);border:1px solid var(--card-border);border-radius:20px;padding:14px 8px}
+.anim-switcher .label{writing-mode:vertical-rl;text-orientation:mixed;font-size:.65rem;letter-spacing:2px;text-transform:uppercase;color:var(--text-muted);font-weight:600;margin-bottom:4px}
+.anim-dot{width:18px;height:18px;border-radius:50%;cursor:pointer;border:2px solid var(--card-border);background:var(--card-bg);transition:all .3s;display:flex;align-items:center;justify-content:center;font-size:.5rem;color:var(--text-muted)}
+.anim-dot:hover{border-color:var(--accent);color:var(--accent)}
+.anim-dot.active{border-color:var(--accent);background:rgba(var(--particle-color),0.15);color:var(--accent)}
+
+/* ========== GAVEL POWER BUTTON ========== */
+.compass-btn{position:fixed;bottom:24px;right:24px;z-index:9000;width:52px;height:52px;border-radius:50%;background:var(--card-bg);backdrop-filter:blur(16px);border:1px solid var(--card-border);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .3s;color:var(--text-muted)}
+.compass-btn:hover{border-color:var(--accent);color:var(--accent)}
+.compass-btn.active{border-color:var(--accent);color:var(--accent);box-shadow:0 0 20px rgba(var(--particle-color),0.4);animation:compass-pulse 2s ease infinite}
+@keyframes compass-pulse{0%,100%{box-shadow:0 0 20px rgba(var(--particle-color),0.4)}50%{box-shadow:0 0 35px rgba(var(--particle-color),0.6)}}
+.compass-btn svg{transition:transform .5s ease}
+.compass-btn.active svg{transform:rotate(360deg)}
+.compass-label{position:absolute;bottom:calc(100% + 8px);right:0;font-size:.6rem;letter-spacing:2px;text-transform:uppercase;color:var(--text-muted);font-weight:600;white-space:nowrap;opacity:0;transition:opacity .3s}
+.compass-btn:hover .compass-label{opacity:1}
+
+/* ========== REVEAL ========== */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-delay-1{transition-delay:.1s}
+.reveal-delay-2{transition-delay:.2s}
+.reveal-delay-3{transition-delay:.3s}
+.reveal-delay-4{transition-delay:.4s}
+
+/* ========== CANVAS ========== */
+#bg-canvas{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none}
+
+/* ========== RESPONSIVE ========== */
+@media(max-width:1024px){
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .about-grid{grid-template-columns:1fr;gap:40px}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+  section{padding:60px 20px}
+  .cards-grid{grid-template-columns:1fr}
+  .team-grid{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:1fr;gap:16px}
+  .form-row{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .anim-switcher{left:8px;padding:10px 6px}
+  .theme-switcher{right:8px;padding:10px 6px}
+  .hero-buttons{flex-direction:column;align-items:center}
+}
+@media(max-width:480px){
+  .hero h1{font-size:2rem}
+  .nav{padding:12px 16px}
+  .nav-logo{font-size:1.1rem}
+  .team-grid{grid-template-columns:1fr}
+}
+
+/* ========== PRINT ========== */
+@media print{
+  .nav,.theme-switcher,.voice-switcher,.anim-switcher,.compass-btn,#cursor-glow,#bg-canvas,#loading-screen,#scroll-progress,.hamburger,.mobile-nav{display:none !important}
+  body{background:#fff;color:#000}
+  section{padding:24px 0;break-inside:avoid}
+  .card,.team-card{border:1px solid #ccc;box-shadow:none;background:#fff}
+  .hero{min-height:auto;padding:40px 0}
+  .hero h1{-webkit-text-fill-color:#000;background:none}
+  .btn-primary{border:1px solid #000;color:#000;background:#fff}
+}
+
+/* ========== VOICE CROSSFADE ========== */
+[data-voice-key]{transition:opacity .3s ease}
+[data-voice-key].voice-fading{opacity:0}
+</style>
+</head>
+<body>
+
+<!-- Skip Link -->
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<!-- Loading Screen -->
+<div id="loading-screen">
+  <div class="logo-text">D &amp; D<span>Draugelis &amp; Draugelis</span></div>
+  <div class="spinner"></div>
+</div>
+
+<!-- Scroll Progress -->
+<div id="scroll-progress"></div>
+
+<!-- Cursor Glow -->
+<div id="cursor-glow"></div>
+
+<!-- Canvas -->
+<canvas id="bg-canvas"></canvas>
+
+<!-- Nav -->
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <a href="#" class="nav-logo"><span>D&amp;D</span> Law</a>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#practice-areas">Practice Areas</a>
+    <a href="#team">Team</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact" class="nav-cta-btn magnetic-btn">Free Consultation</a>
+  </div>
+  <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" role="dialog" aria-label="Mobile navigation">
+  <a href="#about">About</a>
+  <a href="#practice-areas">Practice Areas</a>
+  <a href="#team">Team</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contact">Free Consultation</a>
+</div>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="hero">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-content">
+    <div class="hero-label reveal" data-voice-key="hero-label">Draugelis &amp; Draugelis, PLLC</div>
+    <h1 class="reveal reveal-delay-1" data-voice-key="hero-heading">Creativity. Experience. Results.</h1>
+    <div class="typed-line reveal reveal-delay-2"><span id="typed-text"></span><span class="cursor-blink"></span></div>
+    <div class="hero-buttons reveal reveal-delay-3">
+      <a href="#contact" class="btn-primary magnetic-btn" data-voice-key="hero-cta">Get Your Free Consultation</a>
+      <a href="#practice-areas" class="btn-outline magnetic-btn">Our Practice Areas</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== STATS BAR ========== -->
+<section class="stats-bar" id="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item reveal">
+        <div class="stat-number" data-count="10" data-voice-key="stat-1-num">0+</div>
+        <div class="stat-label" data-voice-key="stat-1-label">Years Combined Experience</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-1">
+        <div class="stat-number" data-count="500" data-voice-key="stat-2-num">0+</div>
+        <div class="stat-label" data-voice-key="stat-2-label">Cases Handled</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-2">
+        <div class="stat-number" data-count="4" data-voice-key="stat-3-num">0+</div>
+        <div class="stat-label" data-voice-key="stat-3-label">Practice Areas</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-3">
+        <div class="stat-number" data-count="0" data-voice-key="stat-4-num">$0</div>
+        <div class="stat-label" data-voice-key="stat-4-label">Upfront Cost to You</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section class="section-alt" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image-placeholder reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/><path d="M10 9h4"/><path d="M10 13h4"/></svg>
+      </div>
+      <div>
+        <div class="section-label reveal" data-voice-key="about-label">Our Story</div>
+        <h2 class="section-title reveal reveal-delay-1" data-voice-key="about-heading">We Know Their Playbook &mdash; Because We Wrote It</h2>
+        <p class="reveal reveal-delay-2" data-voice-key="about-text" style="color:var(--text-muted);margin-bottom:20px">For over a decade, we sat on the other side of the table. We represented the insurance companies, the corporations, the government entities. We learned every tactic they use to deny, delay, and diminish your claim. Then we made a choice &mdash; we left to fight for the people who actually need representation. When Draugelis &amp; Draugelis takes your case, you get attorneys who know exactly how the defense operates, because we used to be the defense.</p>
+        <p class="reveal reveal-delay-3" data-voice-key="about-text-2" style="color:var(--text-muted);margin-bottom:24px">We built this firm on a simple premise: everyone deserves aggressive, experienced legal representation &mdash; not just those who can afford to pay by the hour. That is why we work on a contingency fee basis. You pay nothing unless we win.</p>
+        <div class="about-badge reveal reveal-delay-4">
+          <strong>Contingency Fee</strong> &mdash; You pay nothing unless we win your case
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PRACTICE AREAS ========== -->
+<section id="practice-areas">
+  <div class="container text-center">
+    <div class="section-label reveal" data-voice-key="pa-label">What We Do</div>
+    <h2 class="section-title reveal reveal-delay-1" data-voice-key="pa-heading">Practice Areas</h2>
+    <p class="section-subtitle reveal reveal-delay-2" data-voice-key="pa-subtitle">Aggressive representation across the areas that matter most to individuals and local businesses.</p>
+    <div class="cards-grid">
+      <!-- Personal Injury -->
+      <div class="card reveal">
+        <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6 6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6 6 6 0 0 0 6-6v-4"/><path d="M22 10 A2 2 0 0 0 20 8 A2 2 0 0 0 18 10"/><path d="M22 10v1"/></svg>
+        <h3 data-voice-key="pa-card-1-title">Personal Injury</h3>
+        <p data-voice-key="pa-card-1-text">Car accidents, slip and falls, medical malpractice, wrongful death &mdash; when someone else's negligence changes your life, we fight to make it right. This is our primary focus and our greatest strength.</p>
+      </div>
+      <!-- Criminal Defense -->
+      <div class="card reveal reveal-delay-1">
+        <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><circle cx="12" cy="16" r="1"/></svg>
+        <h3 data-voice-key="pa-card-2-title">Criminal Defense</h3>
+        <p data-voice-key="pa-card-2-text">Facing criminal charges is terrifying. We bring the same trial-tested intensity to your defense, protecting your rights and your future from DUI to felony charges.</p>
+      </div>
+      <!-- Family Law -->
+      <div class="card reveal reveal-delay-2">
+        <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <h3 data-voice-key="pa-card-3-title">Family Law</h3>
+        <p data-voice-key="pa-card-3-text">Divorce, custody, support &mdash; family disputes are deeply personal. We provide firm advocacy while navigating the sensitive realities of family court with the care these cases demand.</p>
+      </div>
+      <!-- Business Disputes -->
+      <div class="card reveal reveal-delay-3">
+        <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M3 7v1a3 3 0 0 0 6 0V7m0 1a3 3 0 0 0 6 0V7m0 1a3 3 0 0 0 6 0V7H3l2-4h14l2 4"/><path d="M5 21V10.85"/><path d="M19 21V10.85"/><path d="M9 21v-4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v4"/></svg>
+        <h3 data-voice-key="pa-card-4-title">Business Disputes</h3>
+        <p data-voice-key="pa-card-4-text">Contract breaches, partnership disputes, unfair competition &mdash; we stand with local businesses against corporate overreach and bad-faith dealings.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TEAM ========== -->
+<section class="section-alt" id="team">
+  <div class="container text-center">
+    <div class="section-label reveal" data-voice-key="team-label">Our Team</div>
+    <h2 class="section-title reveal reveal-delay-1" data-voice-key="team-heading">The People Behind Your Case</h2>
+    <p class="section-subtitle reveal reveal-delay-2" data-voice-key="team-subtitle">Trial-tested attorneys who chose to fight for people, not against them.</p>
+    <div class="team-grid">
+      <div class="team-card reveal">
+        <div class="team-avatar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </div>
+        <div class="team-name">Sam Draugelis</div>
+        <div class="team-role">Partner</div>
+      </div>
+      <div class="team-card reveal reveal-delay-1">
+        <div class="team-avatar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </div>
+        <div class="team-name">Nick Draugelis</div>
+        <div class="team-role">Partner</div>
+      </div>
+      <div class="team-card reveal reveal-delay-2">
+        <div class="team-avatar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </div>
+        <div class="team-name">Chandler Olah</div>
+        <div class="team-role">Attorney</div>
+      </div>
+      <div class="team-card reveal reveal-delay-3">
+        <div class="team-avatar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </div>
+        <div class="team-name">Alex Krysztof</div>
+        <div class="team-role">Attorney</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section id="faq">
+  <div class="container text-center">
+    <div class="section-label reveal" data-voice-key="faq-label">Questions &amp; Answers</div>
+    <h2 class="section-title reveal reveal-delay-1" data-voice-key="faq-heading">Frequently Asked Questions</h2>
+    <p class="section-subtitle reveal reveal-delay-2" data-voice-key="faq-subtitle">Honest answers to the questions we hear most.</p>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item reveal">
+      <div class="faq-question" role="button" tabindex="0" aria-expanded="false" data-voice-key="faq-q-1">
+        <span>How long do I have to file a personal injury claim?</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+      <div class="faq-answer"><div class="faq-answer-inner" data-voice-key="faq-a-1">In Michigan, you generally have three years from the date of your injury to file a personal injury lawsuit. However, certain cases have shorter deadlines &mdash; claims against government entities, medical malpractice, and other specific situations may have different statutes of limitations. Do not wait. Contact us immediately to ensure your rights are protected.</div></div>
+    </div>
+    <div class="faq-item reveal reveal-delay-1">
+      <div class="faq-question" role="button" tabindex="0" aria-expanded="false" data-voice-key="faq-q-2">
+        <span>How much is my case worth?</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+      <div class="faq-answer"><div class="faq-answer-inner" data-voice-key="faq-a-2">Every case is unique. The value depends on the severity of your injuries, medical expenses, lost wages, pain and suffering, and the circumstances of the incident. Any attorney who quotes you a number before reviewing the facts is not being honest with you. We provide a realistic, evidence-based assessment during your free consultation.</div></div>
+    </div>
+    <div class="faq-item reveal reveal-delay-1">
+      <div class="faq-question" role="button" tabindex="0" aria-expanded="false" data-voice-key="faq-q-3">
+        <span>What does it cost to hire you?</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+      <div class="faq-answer"><div class="faq-answer-inner" data-voice-key="faq-a-3">Nothing upfront. We work on a contingency fee basis for personal injury cases, which means we only get paid if we recover compensation for you. Our fee is a percentage of your settlement or verdict. If we do not win, you owe us nothing. The consultation is always free.</div></div>
+    </div>
+    <div class="faq-item reveal reveal-delay-2">
+      <div class="faq-question" role="button" tabindex="0" aria-expanded="false" data-voice-key="faq-q-4">
+        <span>How long will my case take?</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+      <div class="faq-answer"><div class="faq-answer-inner" data-voice-key="faq-a-4">Case timelines vary significantly. A straightforward personal injury settlement might resolve in a few months, while complex litigation or cases that go to trial can take a year or more. We never rush a settlement just to close a file &mdash; we fight for the full value of your case, however long that takes.</div></div>
+    </div>
+    <div class="faq-item reveal reveal-delay-2">
+      <div class="faq-question" role="button" tabindex="0" aria-expanded="false" data-voice-key="faq-q-5">
+        <span>Do I even have a case?</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+      <div class="faq-answer"><div class="faq-answer-inner" data-voice-key="faq-a-5">If someone else's negligence or wrongful action caused you harm, you likely have a case. But the only way to know for certain is to speak with an attorney. Our consultations are free and confidential &mdash; we will review your situation honestly and tell you whether pursuing a claim makes sense.</div></div>
+    </div>
+    <div class="faq-item reveal reveal-delay-3">
+      <div class="faq-question" role="button" tabindex="0" aria-expanded="false" data-voice-key="faq-q-6">
+        <span>What should I do after an accident?</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+      <div class="faq-answer"><div class="faq-answer-inner" data-voice-key="faq-a-6">First, seek medical attention immediately &mdash; even if you feel fine, some injuries take time to manifest. Document everything: take photos, get witness information, file a police report. Do not give a recorded statement to any insurance company before speaking with an attorney. Then call us. The earlier we get involved, the stronger your case.</div></div>
+    </div>
+    <div class="faq-item reveal reveal-delay-3">
+      <div class="faq-question" role="button" tabindex="0" aria-expanded="false" data-voice-key="faq-q-7">
+        <span>Will my case go to trial?</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+      <div class="faq-answer"><div class="faq-answer-inner" data-voice-key="faq-a-7">Most cases settle before trial. However, we are trial lawyers &mdash; it is what we do. Insurance companies know which firms actually try cases and which ones always settle. When the other side knows you have attorneys who will take them to trial without hesitation, they offer better settlements. We prepare every case as if it is going to trial.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CTA / CONTACT ========== -->
+<section class="cta-section section-alt" id="contact">
+  <div class="container">
+    <div class="cta-box reveal">
+      <div class="section-label" data-voice-key="cta-label">Take the First Step</div>
+      <h2 class="section-title" data-voice-key="cta-heading">Get Your Free Consultation</h2>
+      <p class="section-subtitle" style="margin-left:auto;margin-right:auto" data-voice-key="cta-text">No fees. No pressure. No obligation. Tell us what happened and we will tell you honestly whether we can help.</p>
+      <form class="contact-form" onsubmit="event.preventDefault();alert('Thank you. We will be in touch shortly.');">
+        <div class="form-row">
+          <input type="text" class="form-input" placeholder="Your Name" required aria-label="Your name">
+          <input type="tel" class="form-input" placeholder="Phone Number" aria-label="Phone number">
+        </div>
+        <input type="email" class="form-input" placeholder="Email Address" required aria-label="Email address">
+        <textarea class="form-input" placeholder="Briefly describe your situation..." aria-label="Case description"></textarea>
+        <button type="submit" class="btn-primary magnetic-btn" style="align-self:center" data-voice-key="cta-btn">Request Free Consultation</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-about">
+      <h4>Draugelis &amp; Draugelis</h4>
+      <p data-voice-key="footer-about">Former defense firm attorneys now fighting for individuals and local businesses. Personal injury, criminal defense, family law, and business disputes. Free consultations. Contingency fee basis.</p>
+    </div>
+    <div>
+      <h4>Practice Areas</h4>
+      <a href="#practice-areas">Personal Injury</a>
+      <a href="#practice-areas">Criminal Defense</a>
+      <a href="#practice-areas">Family Law</a>
+      <a href="#practice-areas">Business Disputes</a>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <a href="#about">About Us</a>
+      <a href="#team">Our Team</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Free Consultation</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <div class="footer-contact-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>Call for Consultation</span>
+      </div>
+      <div class="footer-contact-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span>info@danddlawfirm.com</span>
+      </div>
+      <div class="footer-contact-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>Michigan</span>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-disclaimer">The information on this website is for general informational purposes only. Nothing on this site should be taken as legal advice for any individual case or situation. This information is not intended to create, and receipt or viewing does not constitute, an attorney-client relationship.</div>
+    <div class="footer-credit">&copy; <span id="year"></span> Draugelis &amp; Draugelis, PLLC. All rights reserved. &nbsp;|&nbsp; Redesign by <a href="https://kirkautomations.com" target="_blank" rel="noopener">Kirk Automations</a></div>
+  </div>
+</footer>
+
+<!-- ========== THEME SWITCHER ========== -->
+<div class="theme-switcher" role="radiogroup" aria-label="Theme selector">
+  <span class="label">Theme</span>
+  <div class="theme-dot" data-theme="verdict" role="radio" tabindex="0" aria-label="Verdict theme" title="Verdict"></div>
+  <div class="theme-dot" data-theme="counsel" role="radio" tabindex="0" aria-label="Counsel theme" title="Counsel"></div>
+  <div class="theme-dot" data-theme="advocate" role="radio" tabindex="0" aria-label="Advocate theme" title="Advocate"></div>
+</div>
+
+<!-- ========== VOICE SWITCHER ========== -->
+<div class="voice-switcher" aria-label="Copy voice selector">
+  <div class="voice-toggle" aria-label="Toggle voice selector" tabindex="0">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+  </div>
+  <div class="voice-dots">
+    <div class="voice-dot" data-voice="statesman" role="radio" tabindex="0" title="Statesman">S</div>
+    <div class="voice-dot" data-voice="trial-lawyer" role="radio" tabindex="0" title="Trial Lawyer">T</div>
+    <div class="voice-dot" data-voice="counselor" role="radio" tabindex="0" title="Counselor">C</div>
+    <div class="voice-dot" data-voice="advocate" role="radio" tabindex="0" title="Advocate">A</div>
+    <div class="voice-dot" data-voice="pragmatist" role="radio" tabindex="0" title="Pragmatist">P</div>
+    <div class="voice-dot" data-voice="storyteller" role="radio" tabindex="0" title="Storyteller">N</div>
+    <div class="voice-dot" data-voice="direct" role="radio" tabindex="0" title="Direct">D</div>
+  </div>
+</div>
+
+<!-- ========== ANIMATION SWITCHER ========== -->
+<div class="anim-switcher" role="radiogroup" aria-label="Animation selector">
+  <span class="label">Anim</span>
+  <div class="anim-dot" data-anim="particles" role="radio" tabindex="0" title="Particles">P</div>
+  <div class="anim-dot" data-anim="matrix" role="radio" tabindex="0" title="Matrix">M</div>
+  <div class="anim-dot" data-anim="starfield" role="radio" tabindex="0" title="Starfield">S</div>
+  <div class="anim-dot" data-anim="aurora" role="radio" tabindex="0" title="Aurora">A</div>
+  <div class="anim-dot" data-anim="fireflies" role="radio" tabindex="0" title="Fireflies">F</div>
+  <div class="anim-dot" data-anim="mesh" role="radio" tabindex="0" title="Mesh">G</div>
+  <div class="anim-dot" data-anim="lightning" role="radio" tabindex="0" title="Lightning">L</div>
+  <div class="anim-dot" data-anim="bubbles" role="radio" tabindex="0" title="Bubbles">B</div>
+  <div class="anim-dot" data-anim="dna" role="radio" tabindex="0" title="DNA">D</div>
+  <div class="anim-dot" data-anim="blobs" role="radio" tabindex="0" title="Blobs">O</div>
+</div>
+
+<!-- ========== GAVEL POWER BUTTON ========== -->
+<div class="compass-btn" role="button" tabindex="0" aria-label="Toggle GAVEL mode">
+  <span class="compass-label">GAVEL</span>
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2l5 5-7 7-5-5 7-7z"/><path d="M9.5 12L4 17.5 6.5 20 12 14.5"/><path d="M2 22l4-4"/><path d="M18 18l4 4"/></svg>
+</div>
+
+<script>
+/* ==========================================================================
+   DRAUGELIS & DRAUGELIS — Complete JavaScript
+   ========================================================================== */
+(function(){
+'use strict';
+
+const $=s=>document.querySelector(s);
+const $$=s=>[...document.querySelectorAll(s)];
+const LS_PREFIX='DANDD';
+const DEFAULT_THEME='verdict';
+const ls={get:(k,d)=>{try{return localStorage.getItem(LS_PREFIX+'-'+k)||d}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(LS_PREFIX+'-'+k,v)}catch(e){}}};
+
+/* ---------- YEAR ---------- */
+const yearEl=$('#year');if(yearEl)yearEl.textContent=new Date().getFullYear();
+
+/* ---------- LOADING SCREEN ---------- */
+setTimeout(()=>{const l=$('#loading-screen');if(l){l.classList.add('fade-out');setTimeout(()=>l.style.display='none',600)}},1500);
+
+/* ---------- SCROLL PROGRESS ---------- */
+const progressBar=$('#scroll-progress');
+function updateProgress(){const h=document.documentElement.scrollHeight-window.innerHeight;if(progressBar&&h>0)progressBar.style.width=(window.scrollY/h*100)+'%'}
+window.addEventListener('scroll',updateProgress,{passive:true});
+
+/* ---------- CURSOR GLOW ---------- */
+const glow=$('#cursor-glow');
+let mx=window.innerWidth/2,my=window.innerHeight/2;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;if(glow){glow.style.left=mx+'px';glow.style.top=my+'px'}});
+document.addEventListener('touchmove',e=>{const t=e.touches[0];mx=t.clientX;my=t.clientY},{passive:true});
+
+/* ---------- NAV SCROLL ---------- */
+const nav=$('.nav');
+window.addEventListener('scroll',()=>{if(nav)nav.classList.toggle('scrolled',window.scrollY>60)},{passive:true});
+
+/* ---------- HAMBURGER ---------- */
+const hamburger=$('.hamburger');
+const mobileNav=$('.mobile-nav');
+if(hamburger&&mobileNav){
+  hamburger.addEventListener('click',()=>{
+    const active=hamburger.classList.toggle('active');
+    mobileNav.classList.toggle('active');
+    hamburger.setAttribute('aria-expanded',String(active));
+    document.body.style.overflow=active?'hidden':'';
+  });
+  mobileNav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+    hamburger.classList.remove('active');mobileNav.classList.remove('active');
+    hamburger.setAttribute('aria-expanded','false');
+    document.body.style.overflow='';
+  }));
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape'&&mobileNav.classList.contains('active')){
+      hamburger.classList.remove('active');mobileNav.classList.remove('active');
+      hamburger.setAttribute('aria-expanded','false');
+      document.body.style.overflow='';
+    }
+  });
+}
+
+/* ---------- SCROLL REVEAL ---------- */
+const revealEls=$$('.reveal');
+const revealObs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');revealObs.unobserve(e.target)}})},{threshold:0.1});
+revealEls.forEach(el=>revealObs.observe(el));
+window.addEventListener('scroll',function(){$$('.reveal:not(.visible)').forEach(el=>{const r=el.getBoundingClientRect();if(r.top<window.innerHeight*0.88)el.classList.add('visible')})},{passive:true});
+
+/* ---------- COUNTER ANIMATION ---------- */
+const counters=$$('[data-count]');
+const counterObs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){animateCounter(e.target);counterObs.unobserve(e.target)}})},{threshold:0.5});
+counters.forEach(el=>counterObs.observe(el));
+function animateCounter(el){
+  const target=parseInt(el.dataset.count);
+  if(target===0){el.textContent='$0';return}
+  const dur=2000;const start=performance.now();
+  function tick(now){
+    const p=Math.min((now-start)/dur,1);
+    const ease=1-Math.pow(1-p,3);
+    const val=Math.floor(ease*target);
+    el.textContent=val.toLocaleString()+'+';
+    if(p<1)requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+
+/* ---------- FAQ ---------- */
+$$('.faq-question').forEach(q=>{
+  q.addEventListener('click',()=>{
+    const item=q.parentElement;
+    const wasActive=item.classList.contains('active');
+    $$('.faq-item').forEach(i=>{i.classList.remove('active');i.querySelector('.faq-answer').style.maxHeight='0';i.querySelector('.faq-question').setAttribute('aria-expanded','false')});
+    if(!wasActive){
+      item.classList.add('active');
+      const ans=item.querySelector('.faq-answer');
+      ans.style.maxHeight=ans.scrollHeight+'px';
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+  q.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();q.click()}});
+});
+
+/* ---------- MAGNETIC BUTTONS ---------- */
+$$('.magnetic-btn').forEach(btn=>{
+  btn.addEventListener('mousemove',e=>{
+    const r=btn.getBoundingClientRect();
+    const cx=r.left+r.width/2,cy=r.top+r.height/2;
+    const dx=(e.clientX-cx)*0.3,dy=(e.clientY-cy)*0.3;
+    btn.style.transform=`translate(${dx}px,${dy}px)`;
+  });
+  btn.addEventListener('mouseleave',()=>{btn.style.transform=''});
+  btn.addEventListener('click',e=>{
+    const ripple=document.createElement('span');ripple.className='ripple';
+    const r=btn.getBoundingClientRect();
+    ripple.style.left=(e.clientX-r.left)+'px';ripple.style.top=(e.clientY-r.top)+'px';
+    ripple.style.width=ripple.style.height=Math.max(r.width,r.height)+'px';
+    btn.appendChild(ripple);setTimeout(()=>ripple.remove(),600);
+  });
+});
+
+/* ---------- CARD TILT ---------- */
+$$('.card').forEach(card=>{
+  card.addEventListener('mousemove',e=>{
+    const r=card.getBoundingClientRect();
+    const x=(e.clientX-r.left)/r.width-.5;
+    const y=(e.clientY-r.top)/r.height-.5;
+    card.style.transform=`perspective(1000px) rotateY(${x*12}deg) rotateX(${-y*12}deg)`;
+  });
+  card.addEventListener('mouseleave',()=>{card.style.transform=''});
+});
+
+/* ==========================================================================
+   THEMES
+   ========================================================================== */
+let currentTheme=ls.get('theme',DEFAULT_THEME);
+function applyTheme(t){
+  currentTheme=t;
+  document.documentElement.setAttribute('data-theme',t);
+  ls.set('theme',t);
+  $$('.theme-dot').forEach(d=>d.classList.toggle('active',d.dataset.theme===t));
+}
+applyTheme(currentTheme);
+$$('.theme-dot').forEach(d=>{
+  d.addEventListener('click',()=>applyTheme(d.dataset.theme));
+  d.addEventListener('keydown',e=>{if(e.key==='Enter')applyTheme(d.dataset.theme)});
+});
+
+/* ==========================================================================
+   TYPING EFFECT
+   ========================================================================== */
+const typedEl=$('#typed-text');
+let typedPhrases=[
+  'We know their playbook \u2014 because we wrote it',
+  'Personal injury attorneys who fight for the people',
+  'No upfront costs. No fees unless we win.',
+  'Trial-tested. Insurance company-approved to fear.',
+  'Creativity. Experience. Results.'
+];
+let phraseIdx=0,charIdx=0,isDeleting=false;
+function typeLoop(){
+  if(!typedEl)return;
+  const phrase=typedPhrases[phraseIdx];
+  if(!isDeleting){
+    typedEl.textContent=phrase.substring(0,charIdx+1);charIdx++;
+    if(charIdx>=phrase.length){setTimeout(()=>{isDeleting=true;typeLoop()},2200);return}
+    setTimeout(typeLoop,45);
+  }else{
+    typedEl.textContent=phrase.substring(0,charIdx-1);charIdx--;
+    if(charIdx<=0){isDeleting=false;phraseIdx=(phraseIdx+1)%typedPhrases.length;setTimeout(typeLoop,400);return}
+    setTimeout(typeLoop,25);
+  }
+}
+setTimeout(typeLoop,1800);
+
+/* ==========================================================================
+   7 COPY VOICES
+   ========================================================================== */
+const VOICES={
+  'statesman':{
+    'hero-label':'Draugelis &amp; Draugelis, PLLC',
+    'hero-heading':'Creativity. Experience. Results.',
+    'hero-cta':'Schedule Your Consultation',
+    'about-label':'Our Foundation',
+    'about-heading':'A Decade of Defense Experience, Now Deployed for You',
+    'about-text':'The attorneys at Draugelis &amp; Draugelis devoted more than ten combined years to the practice of civil defense, representing insurance carriers, corporations, and governmental bodies. That sustained immersion in institutional defense strategy has yielded an uncommon advantage: an intimate understanding of the opposition\'s methods, vulnerabilities, and decision-making frameworks. We departed that world to place our expertise in service of those who need it most &mdash; individuals and local enterprises seeking justice.',
+    'about-text-2':'Our firm operates on a contingency fee model. There are no hourly charges, no retainer fees, and no financial risk to the client. We are compensated only when we secure a favorable outcome on your behalf.',
+    'pa-label':'Areas of Practice',
+    'pa-heading':'Disciplines of Distinction',
+    'pa-subtitle':'Comprehensive legal counsel across four critical practice areas, each informed by rigorous trial experience.',
+    'pa-card-1-title':'Personal Injury',
+    'pa-card-1-text':'Automobile collisions, premises liability, medical negligence, and wrongful death actions. Our primary area of concentration, supported by extensive trial advocacy experience.',
+    'pa-card-2-title':'Criminal Defense',
+    'pa-card-2-text':'From misdemeanor charges to serious felony matters, we provide measured yet vigorous defense of the constitutional rights that safeguard every citizen.',
+    'pa-card-3-title':'Family Law',
+    'pa-card-3-text':'Dissolution of marriage, child custody, and support proceedings. We navigate these sensitive matters with discretion, advocating firmly while respecting the human dimensions involved.',
+    'pa-card-4-title':'Business Disputes',
+    'pa-card-4-text':'Contract disputes, partnership disagreements, and commercial litigation. We stand with local enterprises against those who would undermine fair dealing.',
+    'team-label':'Our Attorneys',
+    'team-heading':'Counsel of Distinction',
+    'team-subtitle':'Attorneys of substance, united by principle and tested by the demands of the courtroom.',
+    'faq-label':'Inquiries Addressed',
+    'faq-heading':'Matters of Common Concern',
+    'faq-subtitle':'Forthright responses to the questions most frequently presented to our firm.',
+    'cta-label':'The Path Forward',
+    'cta-heading':'Request a Consultation',
+    'cta-text':'There is no fee, no obligation, and no pressure. Present your circumstances, and we shall provide an honest assessment of your legal position.',
+    'cta-btn':'Request Consultation',
+    'footer-about':'Established by former defense firm attorneys, Draugelis &amp; Draugelis represents individuals and local businesses across personal injury, criminal defense, family law, and business dispute matters. Consultations are provided without charge.',
+    'stat-1-label':'Years Combined Experience',
+    'stat-2-label':'Cases Handled',
+    'stat-3-label':'Practice Areas',
+    'stat-4-label':'Upfront Cost to You'
+  },
+  'trial-lawyer':{
+    'hero-label':'Draugelis &amp; Draugelis, PLLC',
+    'hero-heading':'They Trained Us. Now We Beat Them.',
+    'hero-cta':'Get in the Fight \u2014 Free Consultation',
+    'about-label':'The Origin',
+    'about-heading':'We Know Their Playbook Because We Wrote It',
+    'about-text':'Ten years. That is how long we spent inside the machine &mdash; defending insurance companies, shielding corporations, protecting government entities from the people they harmed. We learned every dirty trick, every delay tactic, every strategy they use to crush claims and lowball victims. Then we walked out and took everything we knew to the other side.',
+    'about-text-2':'Now when an insurance adjuster tries to stall your claim, we have already anticipated the move. When a defense attorney files a motion to dismiss, we are ready. We do not just practice law &mdash; we go to war for our clients. And we do it on contingency. Zero upfront. Zero unless we win.',
+    'pa-label':'The Arsenal',
+    'pa-heading':'Where We Fight',
+    'pa-subtitle':'Four areas. One mission: make the other side pay for what they did to you.',
+    'pa-card-1-title':'Personal Injury',
+    'pa-card-1-text':'Car wrecks, catastrophic falls, medical screw-ups, wrongful death &mdash; this is our bread and butter. We do not negotiate from weakness. We prepare every case for trial and the insurance companies know it.',
+    'pa-card-2-title':'Criminal Defense',
+    'pa-card-2-text':'The state comes at you with everything it has. We match that intensity. DUI, drug charges, assault, felonies &mdash; we fight charges the same way we fight civil cases: to win.',
+    'pa-card-3-title':'Family Law',
+    'pa-card-3-text':'Custody battles, divorce, child support &mdash; these are not paperwork exercises. They are fights for your family. We bring trial lawyer intensity to every hearing.',
+    'pa-card-4-title':'Business Disputes',
+    'pa-card-4-text':'Someone breached a contract? A partner stole from the business? A competitor played dirty? We do not send polite letters. We litigate.',
+    'team-label':'The Team',
+    'team-heading':'Trial Lawyers. Not Paper Pushers.',
+    'team-subtitle':'Every attorney at this firm has been in the trenches. We do not settle &mdash; we win.',
+    'faq-label':'Intel',
+    'faq-heading':'What You Need to Know',
+    'faq-subtitle':'No legal jargon, no runaround. Straight answers.',
+    'cta-label':'Your Move',
+    'cta-heading':'Stop Waiting. Start Fighting.',
+    'cta-text':'Every day you wait, the insurance company gets stronger. The clock is ticking. Call us now &mdash; the consultation is free and the fight starts today.',
+    'cta-btn':'Start Your Fight Now',
+    'footer-about':'Former defense attorneys who switched sides. We know every tactic insurance companies use because we used to deploy them. Now we use that knowledge to destroy their cases. Free consultations. Contingency fees.',
+    'stat-1-label':'Years Inside the Machine',
+    'stat-2-label':'Battles Fought',
+    'stat-3-label':'Battlegrounds',
+    'stat-4-label':'Your Upfront Cost'
+  },
+  'counselor':{
+    'hero-label':'Draugelis &amp; Draugelis, PLLC',
+    'hero-heading':'You Deserve Someone in Your Corner',
+    'hero-cta':'Let\'s Talk \u2014 Free Consultation',
+    'about-label':'Why We\'re Here',
+    'about-heading':'We Left Big Defense to Stand With You',
+    'about-text':'We spent years representing the other side &mdash; insurance companies, large corporations, government agencies. And throughout that time, we saw good people get hurt, then get hurt again by a system that was not designed to help them. People with real injuries, real losses, and real families who just needed someone to listen and fight for what was right.',
+    'about-text-2':'That is why we started Draugelis &amp; Draugelis. Because everyone going through a difficult time deserves attorneys who genuinely care about the outcome &mdash; not just the billable hours. We work on contingency because we believe financial hardship should never prevent someone from getting the legal help they need.',
+    'pa-label':'How We Help',
+    'pa-heading':'Areas Where We Make a Difference',
+    'pa-subtitle':'Whatever challenge you are facing, we are here to walk through it with you.',
+    'pa-card-1-title':'Personal Injury',
+    'pa-card-1-text':'If you have been hurt due to someone else\'s carelessness &mdash; a car accident, a fall, a medical error &mdash; we understand how overwhelming it can feel. We are here to shoulder that burden and guide you toward the recovery you deserve.',
+    'pa-card-2-title':'Criminal Defense',
+    'pa-card-2-text':'Being charged with a crime can feel like your world is falling apart. We provide calm, compassionate, and relentless defense so you can focus on what matters &mdash; your life and your future.',
+    'pa-card-3-title':'Family Law',
+    'pa-card-3-text':'Family legal matters &mdash; divorce, custody, support &mdash; are among the most emotionally challenging experiences anyone can face. We handle them with the sensitivity and care your family deserves.',
+    'pa-card-4-title':'Business Disputes',
+    'pa-card-4-text':'Your business is your livelihood. When disputes threaten what you have built, we step in with thoughtful strategy and determined advocacy to protect your interests.',
+    'team-label':'Meet Us',
+    'team-heading':'Real People Who Care About Your Case',
+    'team-subtitle':'We are not a faceless firm. Every client works directly with attorneys who are invested in their outcome.',
+    'faq-label':'Your Questions',
+    'faq-heading':'We\'re Happy to Answer',
+    'faq-subtitle':'There is no such thing as a silly question. Here are the ones we hear most often.',
+    'cta-label':'We\'re Listening',
+    'cta-heading':'Tell Us What Happened',
+    'cta-text':'The hardest part is reaching out. But once you do, we are here. No judgment, no pressure, no cost. Just a conversation about how we can help.',
+    'cta-btn':'Reach Out Today',
+    'footer-about':'Draugelis &amp; Draugelis was founded by attorneys who left corporate defense to serve the people who need help most. We offer free consultations and work on contingency &mdash; because justice should not depend on your bank account.',
+    'stat-1-label':'Years Helping People',
+    'stat-2-label':'Families Served',
+    'stat-3-label':'Ways We Help',
+    'stat-4-label':'Cost to Get Started'
+  },
+  'advocate':{
+    'hero-label':'Draugelis &amp; Draugelis, PLLC',
+    'hero-heading':'Your Fight Is Our Fight',
+    'hero-cta':'Free Consultation \u2014 Let\'s Even the Odds',
+    'about-label':'The Mission',
+    'about-heading':'We Switched Sides to Fight for the People',
+    'about-text':'For years, we helped insurance companies deny claims and minimize payouts. We watched real people &mdash; working families, small business owners, everyday folks &mdash; get ground down by a system rigged against them. And we decided we had had enough. We left the defense firms and started Draugelis &amp; Draugelis for one reason: to use everything we know about how the system works to level the playing field.',
+    'about-text-2':'This is not about billable hours or corporate clients. This is about making sure ordinary people have access to the same caliber of legal firepower that corporations take for granted. We work on contingency because the people who need us most should not have to worry about upfront costs.',
+    'pa-label':'The Cause',
+    'pa-heading':'Standing Up Where It Matters',
+    'pa-subtitle':'Whether you are facing an insurance giant or a criminal charge, we fight for the little guy.',
+    'pa-card-1-title':'Personal Injury',
+    'pa-card-1-text':'Insurance companies have armies of lawyers. You deserve one too. From car accidents to wrongful death, we go toe-to-toe with the biggest insurers and we do not back down.',
+    'pa-card-2-title':'Criminal Defense',
+    'pa-card-2-text':'The justice system is supposed to protect everyone equally. When it does not, we step in. We defend ordinary people against the full weight of the prosecution.',
+    'pa-card-3-title':'Family Law',
+    'pa-card-3-text':'Custody fights, divorces, support battles &mdash; the stakes could not be higher. We make sure your voice is heard and your family\'s future is protected.',
+    'pa-card-4-title':'Business Disputes',
+    'pa-card-4-text':'Big corporations bully small businesses every day. We give local business owners the legal muscle to fight back and protect what they have built.',
+    'team-label':'The Fighters',
+    'team-heading':'Attorneys Who Chose to Fight for You',
+    'team-subtitle':'We did not take the easy path. We chose the one that matters.',
+    'faq-label':'Know Your Rights',
+    'faq-heading':'Answers You Deserve',
+    'faq-subtitle':'Knowledge is power. Here is what you need to know before making your next move.',
+    'cta-label':'Join the Fight',
+    'cta-heading':'Take Back What\'s Yours',
+    'cta-text':'The system is not going to fix itself. But with the right attorney in your corner, you can hold the powerful accountable. Start with a free consultation.',
+    'cta-btn':'Fight Back \u2014 Free Consultation',
+    'footer-about':'Draugelis &amp; Draugelis was built on one principle: everyone deserves powerful legal representation, regardless of their bank account. Former corporate defense attorneys, now fighting exclusively for individuals and local businesses.',
+    'stat-1-label':'Years Fighting the System',
+    'stat-2-label':'People Helped',
+    'stat-3-label':'Areas of Battle',
+    'stat-4-label':'Your Risk'
+  },
+  'pragmatist':{
+    'hero-label':'Draugelis &amp; Draugelis, PLLC',
+    'hero-heading':'Facts. Strategy. Outcomes.',
+    'hero-cta':'Free Case Evaluation',
+    'about-label':'Background',
+    'about-heading':'10+ Years Defense Experience. Now on Your Side.',
+    'about-text':'The partners at Draugelis &amp; Draugelis spent over a decade at a large civil defense firm, representing insurance companies, corporations, and government entities. They understand how claims are evaluated, what triggers settlement offers, and what makes defense attorneys recommend going to trial versus settling.',
+    'about-text-2':'That institutional knowledge now serves plaintiffs. The firm operates on a contingency fee basis: no retainer, no hourly rate, no fee unless the client recovers compensation. Initial consultations are free.',
+    'pa-label':'Services',
+    'pa-heading':'Practice Areas',
+    'pa-subtitle':'Four areas of focus. Each backed by trial experience and defense-side insight.',
+    'pa-card-1-title':'Personal Injury',
+    'pa-card-1-text':'Motor vehicle accidents, premises liability, medical malpractice, wrongful death. The firm\'s primary practice area. Cases evaluated on merit, pursued on contingency.',
+    'pa-card-2-title':'Criminal Defense',
+    'pa-card-2-text':'Misdemeanor and felony defense. DUI, drug offenses, assault charges. Thorough case analysis, strategic defense planning, aggressive courtroom representation.',
+    'pa-card-3-title':'Family Law',
+    'pa-card-3-text':'Divorce, custody, child support, spousal support. Outcome-focused representation in domestic relations proceedings.',
+    'pa-card-4-title':'Business Disputes',
+    'pa-card-4-text':'Breach of contract, partnership disputes, unfair business practices. Practical litigation strategy for local business owners.',
+    'team-label':'Personnel',
+    'team-heading':'The Legal Team',
+    'team-subtitle':'Four attorneys with complementary strengths and shared trial experience.',
+    'faq-label':'FAQ',
+    'faq-heading':'Common Questions, Direct Answers',
+    'faq-subtitle':'The information below covers the most frequent client inquiries.',
+    'cta-label':'Next Step',
+    'cta-heading':'Request a Case Evaluation',
+    'cta-text':'Free. Confidential. No obligation. Provide your information and a brief description. An attorney will follow up to discuss your options.',
+    'cta-btn':'Submit for Evaluation',
+    'footer-about':'Draugelis &amp; Draugelis, PLLC. Personal injury, criminal defense, family law, business disputes. Contingency fees. Free consultations. Former defense firm attorneys.',
+    'stat-1-label':'Years Combined Experience',
+    'stat-2-label':'Cases Handled',
+    'stat-3-label':'Practice Areas',
+    'stat-4-label':'Upfront Cost'
+  },
+  'storyteller':{
+    'hero-label':'Draugelis &amp; Draugelis, PLLC',
+    'hero-heading':'Every Case Has a Story. Let Us Tell Yours.',
+    'hero-cta':'Share Your Story \u2014 Free Consultation',
+    'about-label':'The Beginning',
+    'about-heading':'Two Brothers Who Changed Sides',
+    'about-text':'Picture this: two attorneys, years deep into a career defending the largest insurance companies in the state. Every day, they watch claims come across their desk &mdash; a mother rear-ended on her way to pick up her kids, a construction worker injured by faulty equipment, a family destroyed by a drunk driver. And every day, their job is to minimize what those people receive. Until one day, they look at each other and say: we cannot do this anymore.',
+    'about-text-2':'That is how Draugelis &amp; Draugelis was born. Not from a business plan or a market analysis, but from a moment of conscience. Sam and Nick Draugelis walked away from the certainty of corporate defense to build something that actually meant something. And they brought everything they learned with them &mdash; every tactic, every strategy, every weakness in the defense playbook.',
+    'pa-label':'The Chapters',
+    'pa-heading':'Where Your Story Meets Our Expertise',
+    'pa-subtitle':'Every case is unique. Every client has a story that deserves to be told.',
+    'pa-card-1-title':'Personal Injury',
+    'pa-card-1-text':'Behind every personal injury case is a person whose life was upended in an instant. A commute that ended in a hospital. A routine surgery that went wrong. We do not just litigate these cases &mdash; we tell the human story behind them.',
+    'pa-card-2-title':'Criminal Defense',
+    'pa-card-2-text':'The worst chapter of your life does not have to be the last one. Criminal charges can define you &mdash; or they can be something you overcame. We fight to make sure the real story gets told.',
+    'pa-card-3-title':'Family Law',
+    'pa-card-3-text':'No family\'s story is simple. Divorce, custody, the painful unraveling of something that was supposed to last forever. We help you write the next chapter with clarity, strength, and dignity.',
+    'pa-card-4-title':'Business Disputes',
+    'pa-card-4-text':'You built something from nothing. A handshake deal gone wrong, a partner who betrayed your trust, a competitor who played dirty &mdash; we protect the story of what you built.',
+    'team-label':'The Characters',
+    'team-heading':'The Attorneys Behind Every Victory',
+    'team-subtitle':'Every great story needs great characters. Meet the team that will champion yours.',
+    'faq-label':'The Details',
+    'faq-heading':'The Questions Everyone Asks',
+    'faq-subtitle':'Before the story begins, here is what you should know.',
+    'cta-label':'Your Chapter Starts Here',
+    'cta-heading':'Ready to Write Your Next Chapter?',
+    'cta-text':'The best stories do not start with waiting. They start with a single brave decision. Reach out. Tell us what happened. Let us show you what comes next.',
+    'cta-btn':'Begin Your Story',
+    'footer-about':'Draugelis &amp; Draugelis: a law firm born from the belief that every person\'s story matters. Founded by former defense attorneys who switched sides to fight for the people. Free consultations. Contingency fees. Real results.',
+    'stat-1-label':'Years of Turning Points',
+    'stat-2-label':'Stories Championed',
+    'stat-3-label':'Areas of Expertise',
+    'stat-4-label':'Cost of Your First Chapter'
+  },
+  'direct':{
+    'hero-label':'Draugelis &amp; Draugelis, PLLC',
+    'hero-heading':'Injured? Call Us. Free.',
+    'hero-cta':'Free Consultation',
+    'about-label':'Who We Are',
+    'about-heading':'Former Defense Lawyers. Now We Fight for You.',
+    'about-text':'Spent 10+ years defending insurance companies. Left to represent people instead. We know their tactics because we used to use them.',
+    'about-text-2':'Contingency fee. You pay nothing unless we win. Consultation is free.',
+    'pa-label':'What We Do',
+    'pa-heading':'Practice Areas',
+    'pa-subtitle':'Four areas. All backed by trial experience.',
+    'pa-card-1-title':'Personal Injury',
+    'pa-card-1-text':'Car accidents. Falls. Medical malpractice. Wrongful death. Our main focus. We get results.',
+    'pa-card-2-title':'Criminal Defense',
+    'pa-card-2-text':'DUI. Drug charges. Felonies. Aggressive defense. Your rights protected.',
+    'pa-card-3-title':'Family Law',
+    'pa-card-3-text':'Divorce. Custody. Support. Tough cases handled with the intensity they require.',
+    'pa-card-4-title':'Business Disputes',
+    'pa-card-4-text':'Contracts. Partnerships. Competition. We litigate for local businesses.',
+    'team-label':'The Team',
+    'team-heading':'Our Attorneys',
+    'team-subtitle':'Four lawyers. All trial-tested.',
+    'faq-label':'FAQ',
+    'faq-heading':'Quick Answers',
+    'faq-subtitle':'What you need to know.',
+    'cta-label':'Ready?',
+    'cta-heading':'Free Consultation. No Strings.',
+    'cta-text':'Fill out the form. We call you back. Simple.',
+    'cta-btn':'Get Started',
+    'footer-about':'Draugelis &amp; Draugelis. Personal injury. Criminal defense. Family law. Business disputes. Free consultations. Contingency fees. Former defense attorneys.',
+    'stat-1-label':'Years Experience',
+    'stat-2-label':'Cases',
+    'stat-3-label':'Practice Areas',
+    'stat-4-label':'Upfront Cost'
+  }
+};
+
+/* --- Voice Switcher Logic --- */
+let currentVoice=ls.get('voice','statesman');
+const voiceToggle=$('.voice-toggle');
+const voiceSwitcher=$('.voice-switcher');
+
+function applyVoice(v){
+  currentVoice=v;ls.set('voice',v);
+  $$('.voice-dot').forEach(d=>d.classList.toggle('active',d.dataset.voice===v));
+  const voiceData=VOICES[v];if(!voiceData)return;
+  $$('[data-voice-key]').forEach(el=>{
+    const key=el.dataset.voiceKey;
+    if(voiceData[key]!==undefined){
+      el.classList.add('voice-fading');
+      setTimeout(()=>{el.innerHTML=voiceData[key];el.classList.remove('voice-fading')},300);
+    }
+  });
+}
+
+applyVoice(currentVoice);
+
+if(voiceToggle){
+  voiceToggle.addEventListener('click',()=>voiceSwitcher.classList.toggle('expanded'));
+}
+$$('.voice-dot').forEach(d=>{
+  d.addEventListener('click',()=>applyVoice(d.dataset.voice));
+  d.addEventListener('keydown',e=>{if(e.key==='Enter')applyVoice(d.dataset.voice)});
+});
+
+/* ==========================================================================
+   CANVAS ANIMATIONS (10)
+   ========================================================================== */
+const canvas=document.getElementById('bg-canvas');
+const ctx=canvas.getContext('2d');
+let W,H;
+function resizeCanvas(){W=canvas.width=window.innerWidth;H=canvas.height=window.innerHeight}
+resizeCanvas();
+window.addEventListener('resize',()=>{resizeCanvas();if(ANIMS[currentAnim]&&ANIMS[currentAnim].init)ANIMS[currentAnim].init()});
+
+function getPC(){return getComputedStyle(document.documentElement).getPropertyValue('--particle-color').trim()||'196,30,58'}
+const LIGHT_THEME='advocate';
+function isLightTheme(){return document.documentElement.getAttribute('data-theme')===LIGHT_THEME}
+let compassActive=ls.get('compass','off')==='on';
+
+const ANIMS={};
+let animState={};
+let currentAnim=ls.get('anim','particles');
+
+/* ---- 1. PARTICLES ---- */
+ANIMS.particles={
+  init(){
+    const count=compassActive?260:65;
+    animState.parts=[];
+    for(let i=0;i<count;i++){animState.parts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*1.5,vy:(Math.random()-.5)*1.5})}
+  },
+  tick(){
+    ctx.clearRect(0,0,W,H);const pc=getPC();const parts=animState.parts;if(!parts)return;
+    parts.forEach(p=>{
+      const dx=p.x-mx,dy=p.y-my,dist=Math.sqrt(dx*dx+dy*dy);
+      if(dist<180&&dist>0){const f=((180-dist)/180)*3;p.vx+=dx/dist*f;p.vy+=dy/dist*f}
+      p.vx*=0.99;p.vy*=0.99;p.x+=p.vx;p.y+=p.vy;
+      if(p.x<0)p.x=W;if(p.x>W)p.x=0;if(p.y<0)p.y=H;if(p.y>H)p.y=0;
+    });
+    for(let i=0;i<parts.length;i++){for(let j=i+1;j<parts.length;j++){
+      const dx=parts[i].x-parts[j].x,dy=parts[i].y-parts[j].y,d=dx*dx+dy*dy;
+      if(d<19600){ctx.strokeStyle=`rgba(${pc},${1-d/19600})`;ctx.lineWidth=0.6;ctx.beginPath();ctx.moveTo(parts[i].x,parts[i].y);ctx.lineTo(parts[j].x,parts[j].y);ctx.stroke()}
+    }}
+    parts.forEach(p=>{ctx.fillStyle=`rgba(${pc},0.7)`;ctx.beginPath();ctx.arc(p.x,p.y,2,0,Math.PI*2);ctx.fill()});
+  }
+};
+
+/* ---- 2. MATRIX ---- */
+ANIMS.matrix={
+  init(){const fs=16;const cols=Math.ceil(W/fs);animState.drops=Array.from({length:cols},()=>Math.random()*H/fs|0);animState.fs=fs;animState.cols=cols},
+  tick(){const{drops,fs,cols}=animState;if(!drops)return;const pc=getPC();const bg=isLightTheme()?'rgba(245,240,232,0.06)':'rgba(26,26,26,0.06)';ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);ctx.font=fs+'px monospace';for(let i=0;i<cols;i++){const dx=i*fs-mx,dy=drops[i]*fs-my;if(Math.sqrt(dx*dx+dy*dy)<120)continue;const ch=String.fromCharCode(0x30+Math.random()*94|0);const bright=Math.random()<0.08;ctx.fillStyle=bright?`rgba(${pc},1)`:`rgba(${pc},0.4)`;ctx.fillText(ch,i*fs,drops[i]*fs);if(drops[i]*fs>H&&Math.random()>0.97)drops[i]=0;drops[i]++}}
+};
+
+/* ---- 3. STARFIELD ---- */
+ANIMS.starfield={
+  init(){const count=compassActive?1600:400;animState.stars=Array.from({length:count},()=>({x:Math.random()*W-W/2,y:Math.random()*H-H/2,z:Math.random()*W}))},
+  tick(){ctx.clearRect(0,0,W,H);const pc=getPC();const stars=animState.stars;if(!stars)return;const cx=(mx-W/2)*0.001,cy=(my-H/2)*0.001;stars.forEach(s=>{s.z-=compassActive?6:3;if(s.z<1){s.x=Math.random()*W-W/2;s.y=Math.random()*H-H/2;s.z=W}const k=128/s.z;const sx=(s.x+cx*s.z)*k+W/2;const sy=(s.y+cy*s.z)*k+H/2;const pz=s.z+3;const pk=128/pz;const px=(s.x+cx*pz)*pk+W/2;const py=(s.y+cy*pz)*pk+H/2;const alpha=1-s.z/W;const size=Math.max(0.5,(1-s.z/W)*2.5);ctx.strokeStyle=`rgba(${pc},${alpha})`;ctx.lineWidth=size;ctx.beginPath();ctx.moveTo(px,py);ctx.lineTo(sx,sy);ctx.stroke()})}
+};
+
+/* ---- 4. AURORA ---- */
+ANIMS.aurora={
+  init(){animState.t=0},
+  tick(){ctx.clearRect(0,0,W,H);const pc=getPC();animState.t+=0.005;const t=animState.t;const mxN=mx/W,myN=my/H;for(let b=0;b<5;b++){ctx.beginPath();ctx.moveTo(0,H);for(let x=0;x<=W;x+=4){const n=x/W;const y=H*0.4+Math.sin(n*4+t+b*0.7+mxN*2)*80+Math.sin(n*7+t*1.3+b)*40+Math.sin(n*11+t*0.7)*20+(myN-0.5)*60;ctx.lineTo(x,y)}ctx.lineTo(W,H);ctx.closePath();ctx.fillStyle=`rgba(${pc},${0.08-b*0.01})`;ctx.fill()}}
+};
+
+/* ---- 5. FIREFLIES ---- */
+ANIMS.fireflies={
+  init(){const count=compassActive?200:50;animState.flies=Array.from({length:count},()=>({x:Math.random()*W,y:Math.random()*H,vx:0,vy:0,r:3+Math.random()*5,phase:Math.random()*Math.PI*2,speed:0.5+Math.random()*1.5}));animState.t=0},
+  tick(){ctx.clearRect(0,0,W,H);const pc=getPC();animState.t+=0.02;const t=animState.t;const flies=animState.flies;if(!flies)return;flies.forEach(f=>{const dx=f.x-mx,dy=f.y-my,dist=Math.sqrt(dx*dx+dy*dy);if(dist<150&&dist>0){const force=((150-dist)/150)*2;f.vx+=dx/dist*force;f.vy+=dy/dist*force}f.vx+=Math.sin(t*f.speed+f.phase)*0.1;f.vy+=Math.cos(t*f.speed*0.7+f.phase)*0.1;f.vx*=0.97;f.vy*=0.97;f.x+=f.vx;f.y+=f.vy;if(f.x<-20)f.x=W+20;if(f.x>W+20)f.x=-20;if(f.y<-20)f.y=H+20;if(f.y>H+20)f.y=-20;const glow=0.5+0.5*Math.sin(t*2+f.phase);const grad=ctx.createRadialGradient(f.x,f.y,0,f.x,f.y,f.r*4);grad.addColorStop(0,`rgba(${pc},${0.6*glow})`);grad.addColorStop(1,'transparent');ctx.fillStyle=grad;ctx.beginPath();ctx.arc(f.x,f.y,f.r*4,0,Math.PI*2);ctx.fill();ctx.fillStyle=`rgba(${pc},${glow})`;ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,Math.PI*2);ctx.fill()})}
+};
+
+/* ---- 6. MESH ---- */
+ANIMS.mesh={
+  init(){const sp=80;animState.nodes=[];animState.sp=sp;for(let x=-sp;x<=W+sp;x+=sp){for(let y=-sp;y<=H+sp;y+=sp){animState.nodes.push({ox:x,oy:y,x:x,y:y})}}},
+  tick(){ctx.clearRect(0,0,W,H);const pc=getPC();const nodes=animState.nodes;const sp=animState.sp;if(!nodes)return;nodes.forEach(n=>{const dx=n.x-mx,dy=n.y-my,dist=Math.sqrt(dx*dx+dy*dy);if(dist<200&&dist>0){const push=((200-dist)/200)*40;n.x=n.ox+dx/dist*push;n.y=n.oy+dy/dist*push}else{n.x+=(n.ox-n.x)*0.1;n.y+=(n.oy-n.y)*0.1}});const maxD=sp*1.5;for(let i=0;i<nodes.length;i++){for(let j=i+1;j<nodes.length;j++){const dx=nodes[i].x-nodes[j].x,dy=nodes[i].y-nodes[j].y,d=Math.sqrt(dx*dx+dy*dy);if(d<maxD){ctx.strokeStyle=`rgba(${pc},${(1-d/maxD)*0.3})`;ctx.lineWidth=0.5;ctx.beginPath();ctx.moveTo(nodes[i].x,nodes[i].y);ctx.lineTo(nodes[j].x,nodes[j].y);ctx.stroke()}}}nodes.forEach(n=>{ctx.fillStyle=`rgba(${pc},0.5)`;ctx.beginPath();ctx.arc(n.x,n.y,1.5,0,Math.PI*2);ctx.fill()})}
+};
+
+/* ---- 7. LIGHTNING ---- */
+ANIMS.lightning={
+  init(){animState.bolts=[];animState.frame=0},
+  tick(){const pc=getPC();const bg=isLightTheme()?'rgba(245,240,232,0.15)':'rgba(26,26,26,0.15)';ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);animState.frame++;const interval=compassActive?10:40;if(animState.frame%interval===0){const sx=Math.random()*W;animState.bolts.push({points:genBolt(sx,0,mx||W/2,my||H/2,6),life:20})}animState.bolts=animState.bolts.filter(b=>b.life>0);animState.bolts.forEach(b=>{const alpha=b.life/20;ctx.strokeStyle=`rgba(${pc},${alpha*0.3})`;ctx.lineWidth=6;ctx.beginPath();b.points.forEach((p,i)=>{i===0?ctx.moveTo(p[0],p[1]):ctx.lineTo(p[0],p[1])});ctx.stroke();ctx.strokeStyle=`rgba(${pc},${alpha})`;ctx.lineWidth=2;ctx.beginPath();b.points.forEach((p,i)=>{i===0?ctx.moveTo(p[0],p[1]):ctx.lineTo(p[0],p[1])});ctx.stroke();b.life--})}
+};
+function genBolt(x1,y1,x2,y2,depth){if(depth===0)return[[x1,y1],[x2,y2]];const mx2=(x1+x2)/2+(Math.random()-.5)*(y2-y1)*0.3;const my2=(y1+y2)/2+(Math.random()-.5)*Math.abs(x2-x1)*0.3;let pts=[...genBolt(x1,y1,mx2,my2,depth-1),...genBolt(mx2,my2,x2,y2,depth-1).slice(1)];if(depth>2&&Math.random()<0.3){const bx=mx2+(Math.random()-.5)*100;const by=my2+50+Math.random()*100;pts=pts.concat(genBolt(mx2,my2,bx,by,depth-2))}return pts}
+
+/* ---- 8. BUBBLES ---- */
+ANIMS.bubbles={
+  init(){const count=compassActive?160:40;animState.bubbles=Array.from({length:count},()=>({x:Math.random()*W,y:H+Math.random()*H,r:8+Math.random()*20,speed:0.5+Math.random()*1.5,phase:Math.random()*Math.PI*2}));animState.t=0},
+  tick(){ctx.clearRect(0,0,W,H);const pc=getPC();animState.t+=0.02;const t=animState.t;const bubs=animState.bubbles;if(!bubs)return;bubs.forEach(b=>{b.y-=b.speed;b.x+=Math.sin(t+b.phase)*0.5;if(b.y<-b.r*2){b.y=H+b.r*2;b.x=Math.random()*W}const dx=b.x-mx,dy=b.y-my,dist=Math.sqrt(dx*dx+dy*dy);if(dist<180&&dist>0){const f=((180-dist)/180)*2;b.x+=-dy/dist*f;b.y+=dx/dist*f}ctx.strokeStyle=`rgba(${pc},0.3)`;ctx.lineWidth=1;ctx.beginPath();ctx.arc(b.x,b.y,b.r,0,Math.PI*2);ctx.stroke();const hg=ctx.createRadialGradient(b.x-b.r*0.3,b.y-b.r*0.3,0,b.x,b.y,b.r);hg.addColorStop(0,`rgba(${pc},0.15)`);hg.addColorStop(1,'transparent');ctx.fillStyle=hg;ctx.beginPath();ctx.arc(b.x,b.y,b.r,0,Math.PI*2);ctx.fill()})}
+};
+
+/* ---- 9. DNA ---- */
+ANIMS.dna={
+  init(){animState.t=0;animState.nodes=60},
+  tick(){ctx.clearRect(0,0,W,H);const pc=getPC();const n=animState.nodes;const mxSpeed=(mx/W-0.5)*0.08;const myTilt=(my/H-0.5)*100;animState.t+=0.02+mxSpeed;const t=animState.t;const cxc=W/2,cyc=H/2;const radiusBase=120;const pts=[];for(let i=0;i<n;i++){const angle=t+i*(Math.PI*2/30);const yPos=cyc-n*5+i*10+myTilt;const r=radiusBase+Math.sin(angle*0.3)*20;const z1=Math.sin(angle);const z2=Math.sin(angle+Math.PI);pts.push({x:cxc+Math.cos(angle)*r,y:yPos,z:z1,strand:0,i});pts.push({x:cxc+Math.cos(angle+Math.PI)*r,y:yPos,z:z2,strand:1,i})}pts.sort((a,b)=>a.z-b.z);for(let i=0;i<n;i+=3){const angle=t+i*(Math.PI*2/30);const yPos=cyc-n*5+i*10+myTilt;const r=radiusBase+Math.sin(angle*0.3)*20;const x1=cxc+Math.cos(angle)*r;const x2=cxc+Math.cos(angle+Math.PI)*r;ctx.strokeStyle=`rgba(${pc},0.15)`;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(x1,yPos);ctx.lineTo(x2,yPos);ctx.stroke()}pts.forEach(p=>{const alpha=0.3+(p.z+1)/2*0.5;const size=2+(p.z+1)/2*3;ctx.fillStyle=`rgba(${pc},${alpha})`;ctx.beginPath();ctx.arc(p.x,p.y,size,0,Math.PI*2);ctx.fill()})}
+};
+
+/* ---- 10. BLOBS ---- */
+ANIMS.blobs={
+  init(){const count=compassActive?24:8;animState.blobs=Array.from({length:count},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*2,vy:(Math.random()-.5)*2,r:40+Math.random()*60}));const scale=4;animState.oc=document.createElement('canvas');animState.oc.width=Math.ceil(W/scale);animState.oc.height=Math.ceil(H/scale);animState.octx=animState.oc.getContext('2d');animState.scale=scale},
+  tick(){const blobs=animState.blobs;if(!blobs)return;const pc=getPC();const s=animState.scale;const ow=animState.oc.width,oh=animState.oc.height;const octx=animState.octx;blobs.forEach(b=>{const dx=mx-b.x,dy=my-b.y,dist=Math.sqrt(dx*dx+dy*dy);if(dist>0){b.vx+=dx/dist*0.08;b.vy+=dy/dist*0.08}b.vx*=0.99;b.vy*=0.99;b.x+=b.vx;b.y+=b.vy;if(b.x<-b.r)b.x=W+b.r;if(b.x>W+b.r)b.x=-b.r;if(b.y<-b.r)b.y=H+b.r;if(b.y>H+b.r)b.y=-b.r});const id=octx.createImageData(ow,oh);const pcs=pc.split(',').map(Number);for(let py=0;py<oh;py++){for(let px=0;px<ow;px++){let sum=0;const rx=px*s,ry=py*s;blobs.forEach(b=>{const dx=rx-b.x,dy=ry-b.y;sum+=b.r*b.r/(dx*dx+dy*dy+1)});const idx=(py*ow+px)*4;if(sum>0.7){const a=Math.min(1,(sum-0.7)*1.5);id.data[idx]=pcs[0];id.data[idx+1]=pcs[1];id.data[idx+2]=pcs[2];id.data[idx+3]=a*120|0}}}octx.putImageData(id,0,0);ctx.clearRect(0,0,W,H);ctx.drawImage(animState.oc,0,0,W,H);blobs.forEach(b=>{const g=ctx.createRadialGradient(b.x,b.y,0,b.x,b.y,b.r*0.8);g.addColorStop(0,`rgba(${pc},0.08)`);g.addColorStop(1,'transparent');ctx.fillStyle=g;ctx.beginPath();ctx.arc(b.x,b.y,b.r*0.8,0,Math.PI*2);ctx.fill()})}
+};
+
+/* ---- Anim Switcher ---- */
+function switchAnim(name){animState={};ctx.clearRect(0,0,W,H);currentAnim=name;if(ANIMS[name])ANIMS[name].init();ls.set('anim',name);$$('.anim-dot').forEach(d=>d.classList.toggle('active',d.dataset.anim===name))}
+$$('.anim-dot').forEach(d=>{d.addEventListener('click',()=>switchAnim(d.dataset.anim));d.addEventListener('keydown',e=>{if(e.key==='Enter')switchAnim(d.dataset.anim)})});
+if(!ANIMS[currentAnim])currentAnim='particles';
+switchAnim(currentAnim);
+function animLoop(){if(ANIMS[currentAnim]&&ANIMS[currentAnim].tick)ANIMS[currentAnim].tick();requestAnimationFrame(animLoop)}
+animLoop();
+
+/* ---- GAVEL POWER BUTTON ---- */
+const compassBtn=$('.compass-btn');
+function toggleCompass(){
+  compassActive=!compassActive;
+  ls.set('compass',compassActive?'on':'off');
+  compassBtn.classList.toggle('active',compassActive);
+  switchAnim(currentAnim);
+  if(compassActive){
+    document.body.style.transition='filter .15s';
+    document.body.style.filter='brightness(1.3)';
+    setTimeout(()=>{document.body.style.filter='';},150);
+  }
+}
+if(compassBtn){
+  compassBtn.classList.toggle('active',compassActive);
+  compassBtn.addEventListener('click',toggleCompass);
+  compassBtn.addEventListener('keydown',e=>{if(e.key==='Enter')toggleCompass()});
+}
+
+})();
+</script>
+</body>
+</html>
